@@ -1,0 +1,4 @@
+results_*.csv
+*.bak
+.env
+__pycache__/
